@@ -9,7 +9,7 @@ I prefer simple systems that can grow.
 Start with something understandable.  
 Make the data flow visible.  
 Add observability early.  
-Automate the boring parts.  
+Automate repetition.  
 Document enough that the setup can be rebuilt later.
 
 ---
